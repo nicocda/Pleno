@@ -1,7 +1,9 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
   <ItemGroup>
-    <PackageReference Include="WolverineFx.Marten" Version="6.49.0" />
+    <PackageReference Include="Marten" Version="9.64.0" />
+    <PackageReference Include="Npgsql" Version="10.0.4" />
+    <PackageReference Include="WolverineFx.Marten" Version="6.68.1" />
     <FrameworkReference Include="Microsoft.AspNetCore.App" />
     <ProjectReference Include="..\..\Casino.Contracts\Casino.Contracts.csproj" />
     <ProjectReference Include="..\..\Casino.BuildingBlocks\Casino.BuildingBlocks.csproj" />
